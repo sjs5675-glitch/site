@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>서재성 과학 · 원리로 꿰뚫는 과학</title>
+<script>
+  // =========================================================================
+  // [동적 QR 목적지 설정]
+  // 추후 공식 웹사이트 오픈 시 아래 따옴표 안에 새 주소만 입력하고 저장(Commit)하면,
+  // 이미 인쇄된 모든 대봉투의 '웹사이트 QR'이 즉시 새 사이트로 자동 이동합니다!
+  // 예시: const REDIRECT_URL = "https://haribosci.com";
+  // =========================================================================
+  const REDIRECT_URL = "";
+
+  if (REDIRECT_URL && REDIRECT_URL.trim().startsWith("http")) {
+    window.location.replace(REDIRECT_URL.trim());
+  }
+</script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+    background: linear-gradient(160deg, #F8FAFC 0%, #EFF6FF 55%, #FEFCE8 100%);
+    color: #152344;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    width: 100%;
+    max-width: 400px;
+    background: #FFFFFF;
+    border: 2px solid #152344;
+    border-radius: 20px;
+    padding: 32px 24px 26px;
+    box-shadow: 6px 6px 0 #BFDBFE;
+    text-align: center;
+  }
+  .tiles {
+    display: inline-flex;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .tile {
+    width: 48px;
+    height: 54px;
+    border-radius: 8px;
+    padding: 4px 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-weight: 900;
+  }
+  .t1 { background: #152344; color: #FFF; box-shadow: 2px 2px 0 #38BDF8; }
+  .t2 { background: #2563EB; color: #FFF; box-shadow: 2px 2px 0 #93C5FD; }
+  .t3 { background: #38BDF8; color: #0F172A; box-shadow: 2px 2px 0 #152344; }
+  .num { font-family: monospace; font-size: 9px; text-align: left; opacity: 0.85; }
+  .sym { font-size: 20px; line-height: 1; }
+  .cap { font-family: monospace; font-size: 8px; opacity: 0.9; }
+  h1 { font-size: 22px; font-weight: 900; letter-spacing: -0.02em; }
+  .sub { font-size: 13.5px; font-weight: 700; color: #2563EB; margin-top: 4px; }
+  .badge {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 7px 14px;
+    border-radius: 99px;
+    background: #EFF6FF;
+    border: 1.5px solid #BFDBFE;
+    color: #1D4ED8;
+    font-size: 13px;
+    font-weight: 800;
+  }
+  .desc {
+    margin-top: 12px;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: #475569;
+  }
+  .btns {
+    margin-top: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 800;
+    padding: 13px 16px;
+    border-radius: 12px;
+    border: 1.8px solid #152344;
+    transition: transform 0.12s ease;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-yt { background: #FEF2F2; color: #B91C1C; box-shadow: 3px 3px 0 #FECACA; }
+  .btn-ig { background: #EFF6FF; color: #1D4ED8; box-shadow: 3px 3px 0 #BFDBFE; }
+  .foot {
+    margin-top: 22px;
+    font-size: 11.5px;
+    color: #94A3B8;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="tiles">
+      <div class="tile t1"><span class="num">01</span><span class="sym">S</span><span class="cap">Science</span></div>
+      <div class="tile t2"><span class="num">02</span><span class="sym">J</span><span class="cap">Joy</span></div>
+      <div class="tile t3"><span class="num">03</span><span class="sym">S</span><span class="cap">Study</span></div>
+    </div>
+    <h1>서재성 과학</h1>
+    <div class="sub">원리로 꿰뚫는 과학</div>
+    <div class="badge">공식 웹사이트 준비 중입니다</div>
+    <p class="desc">
+      더 편리한 복습 영상과 학습 자료를 담은<br/>
+      서재성 과학 공식 사이트를 준비하고 있습니다.<br/>
+      오픈 전까지 아래 채널에서 만나요!
+    </p>
+    <div class="btns">
+      <a class="btn btn-yt" href="https://youtube.com/@haribosci">▶ 유튜브 바로가기 (@haribosci)</a>
+      <a class="btn btn-ig" href="https://instagram.com/haribosci">◎ 인스타그램 바로가기 (@haribosci)</a>
+    </div>
+    <div class="foot">SEO JAE SUNG SCIENCE · @haribosci</div>
+  </main>
+</body>
+</html>
